@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this Czech MiCA CASP register or CC-RES-2026-01 TCO dataset in research, journalism, or compliance tooling, please cite it as below."
+type: dataset
+title: "Czech MiCA Crypto-Asset Service Provider (CASP) Register & Empirical Market Efficiency Dataset (CC-RES-2026-01 v2.0)"
+version: "2.0.0"
+date-released: "2026-12-13"
+license: CC-BY-4.0
+doi: "10.5281/zenodo.25097217"
+url: "https://cryptoczechia.com/licensed-crypto-providers/"
+repository-code: "https://github.com/molotroka123-cell/czech-mica-crypto-register-2026"
+authors:
+  - family-names: "Bunkovskyi"
+    given-names: "Kostiantyn"
+    affiliation: "CryptoCzechia (TRENDEDGE s.r.o., Prague)"
+    email: "info@cryptoczechia.com"
+keywords:
+  - MiCA
+  - Czech National Bank
+  - CNB
+  - CASP
+  - Czech Republic
+  - crypto regulation
+  - Bitcoin TCO
+  - Central Europe
+  - open data

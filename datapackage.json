@@ -1,0 +1,52 @@
+{
+  "profile": "tabular-data-package",
+  "name": "czech-mica-crypto-register-2026",
+  "title": "Czech MiCA CASP Register & CC-RES-2026-01 Market Efficiency Open Data (2026)",
+  "description": "Open CC BY 4.0 datasets compiled by CryptoCzechia (TRENDEDGE s.r.o., Prague): 202 active EU MiCA Crypto-Asset Service Providers serving Czechia (CNB + ESMA) and 5-year Bitcoin TCO comparison model (CC-RES-2026-01 v2.0).",
+  "version": "2.0.0",
+  "homepage": "https://cryptoczechia.com/licensed-crypto-providers/",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0 International"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Kostiantyn Bunkovskyi (CryptoCzechia / TRENDEDGE s.r.o.)",
+      "email": "info@cryptoczechia.com",
+      "role": "author"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Czech National Bank (CNB) Regulated Entities Register",
+      "path": "https://www.cnb.cz/"
+    },
+    {
+      "title": "ESMA MiCA Interim Register",
+      "path": "https://www.esma.europa.eu/"
+    },
+    {
+      "title": "CryptoCzechia Empirical Study CC-RES-2026-01 v2.0",
+      "path": "https://cryptoczechia.com/cs/clanky/studie-cryptoczechia-01-efektivita-ceskeho-kryptotrhu-po-mica-2026/"
+    }
+  ],
+  "resources": [
+    {
+      "name": "czech-mica-register",
+      "path": "czech-mica-register.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "202 active MiCA CASPs serving the Czech Republic (CNB domestic + EEA passported)."
+    },
+    {
+      "name": "cc-res-2026-01-tco-dataset",
+      "path": "cc-res-2026-01-tco-dataset.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Reproducible 5-year Bitcoin Total Cost of Ownership (TCO) empirical dataset across Czech & EU venues (CC-RES-2026-01 v2.0)."
+    }
+  ]
+}

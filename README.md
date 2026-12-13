@@ -58,3 +58,13 @@ Continuously synced open-data index of **Czech National Bank (ČNB) authorised C
 
 - **License:** CC BY 4.0 (underlying ESMA interim register data via CASP Tracker, `casptracker.eu`, convenience copy compiled by CryptoCzechia).
 - **Publisher:** `TRENDEDGE s.r.o.` (IČO `24034339`, Rybná 716/24, 110 00 Praha 1, Czech Republic) — **Kostiantyn Bunkovskyi**, CEO & Editor-in-Chief (`info@cryptoczechia.com`).
+
+---
+
+## Empirical Study CC-RES-2026-01 v2.0 & Free Czech Crypto Tools (December 2026)
+
+- **Empirical Study (CS):** [Studie CC-RES-2026-01: Efektivita českého kryptotrhu po MiCA 2026](https://cryptoczechia.com/cs/clanky/studie-cryptoczechia-01-efektivita-ceskeho-kryptotrhu-po-mica-2026/)
+- **2026 Czech Crypto Tax & 3-Year Time-Test Calculator:** [English Calculator](https://cryptoczechia.com/crypto-time-test-calculator/) · [Česká kalkulačka daně z kryptoměn](https://cryptoczechia.com/cs/kalkulacka-dane-z-kryptomen/)
+- **CryptoCzechia Magazine Issue 02 (13 Dec 2026):** [EN](https://cryptoczechia.com/articles/week-in-czechia-13-december-2026-crypto-taxes-ai-jobs/) · [CS](https://cryptoczechia.com/cs/clanky/tyden-v-cesku-13-prosince-2026-dane-z-krypta-a-ai-prace/) · [RU](https://cryptoczechia.com/ru/stati/nedelya-v-chehii-13-dekabrya-2026-nalogi-na-kriptu-i-ii-rabota/)
+- **Open Datasets:** `czech-mica-register.csv` (202 active MiCA CASPs) · `cc-res-2026-01-tco-dataset.csv` (5-year BTC TCO model) · `datapackage.json` (Frictionless Open Data) · `CITATION.cff`
+- **Publisher Verification (Impressum):** [TRENDEDGE s.r.o. (IČO 24034339, Prague)](https://cryptoczechia.com/impressum/) · [Trustpilot](https://www.trustpilot.com/review/cryptoczechia.com)
