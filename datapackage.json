@@ -2,7 +2,7 @@
   "profile": "tabular-data-package",
   "name": "czech-mica-crypto-register-2026",
   "title": "Czech MiCA CASP Register & CC-RES-2026-01 Market Efficiency Open Data (2026)",
-  "description": "Open CC BY 4.0 datasets compiled by CryptoCzechia (TRENDEDGE s.r.o., Prague): 202 active EU MiCA Crypto-Asset Service Providers serving Czechia (CNB + ESMA) and 5-year Bitcoin TCO comparison model (CC-RES-2026-01 v2.0).",
+  "description": "Historical data for the Czech market. The 3 December 2026 register contains 202 listed entries. The separate cost comparison uses 13 configurations on 10 December 2026. The working paper DOI applies to the cost study.",
   "version": "2.0.0",
   "homepage": "https://cryptoczechia.com/licensed-crypto-providers/",
   "licenses": [
@@ -39,14 +39,14 @@
       "path": "czech-mica-register.csv",
       "format": "csv",
       "mediatype": "text/csv",
-      "description": "202 active MiCA CASPs serving the Czech Republic (CNB domestic + EEA passported)."
+      "description": "202 entries marked listed in the 3 December 2026 snapshot. The companion status file includes two additional ended records."
     },
     {
       "name": "cc-res-2026-01-tco-dataset",
       "path": "cc-res-2026-01-tco-dataset.csv",
       "format": "csv",
       "mediatype": "text/csv",
-      "description": "Reproducible 5-year Bitcoin Total Cost of Ownership (TCO) empirical dataset across Czech & EU venues (CC-RES-2026-01 v2.0)."
+      "description": "13 configurations across four channels, 10 December 2026. Source study CC-RES-2026-01, DOI 10.5281/zenodo.25097217."
     }
   ]
 }

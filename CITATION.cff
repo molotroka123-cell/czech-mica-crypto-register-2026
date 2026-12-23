@@ -1,12 +1,11 @@
 cff-version: 1.2.0
-message: "If you use this Czech MiCA CASP register or CC-RES-2026-01 TCO dataset in research, journalism, or compliance tooling, please cite it as below."
+message: "For the register, cite this dataset with the file name and commit. For the cost comparison, cite the CC-RES-2026-01 working paper listed under references."
 type: dataset
-title: "Czech MiCA Crypto-Asset Service Provider (CASP) Register & Empirical Market Efficiency Dataset (CC-RES-2026-01 v2.0)"
+title: "Czech MiCA register snapshots and Bitcoin transaction cost data"
 version: "2.0.0"
 date-released: "2026-12-13"
 license: CC-BY-4.0
-doi: "10.5281/zenodo.25097217"
-url: "https://cryptoczechia.com/licensed-crypto-providers/"
+url: "https://github.com/molotroka123-cell/czech-mica-crypto-register-2026/tree/ec44638315adf9ba07b743cbb60e39887c755559"
 repository-code: "https://github.com/molotroka123-cell/czech-mica-crypto-register-2026"
 authors:
   - family-names: "Bunkovskyi"
@@ -23,3 +22,12 @@ keywords:
   - Bitcoin TCO
   - Central Europe
   - open data
+references:
+  - type: report
+    title: "Efficiency of the Czech Cryptocurrency Market After MiCA: Supply Structure, Transaction Costs, and Tax Transparency (CC-RES-2026-01, Version 2.0)"
+    authors:
+      - family-names: "Bunkovskyi"
+        given-names: "Kostiantyn"
+    year: 2026
+    doi: "10.5281/zenodo.25097217"
+    url: "https://cryptoczechia.com/articles/cryptoczechia-research-01-empirical-analysis-czech-crypto-market-mica-2026/"

@@ -6,7 +6,7 @@ A set of dated snapshots of crypto service providers in the Czech market under M
 - **Český registr (CS):** https://cryptoczechia.com/cs/licencovane-kryptosluzby/
 - **Реестр MiCA (RU):** https://cryptoczechia.com/ru/licenzirovannye-kriptoservisy/
 - **Research CSV with status and end dates (CC BY 4.0):** https://cryptoczechia.com/research/data/mica-register.csv
-- **Zenodo record:** https://zenodo.org/records/25097217
+- **Zenodo record for the cost study (CC-RES-2026-01):** https://zenodo.org/records/25097217
 - **Live Czech/CEE Crypto & Policy Briefing (Telegram):** https://t.me/+DtWiLD0yybljMjYy
 
 ---
@@ -17,9 +17,11 @@ On 10 December 2026 the Czech-market selection contained **203 entities**. Twelv
 
 | File | What a row represents | Count at review |
 |---|---|---:|
-| [Repository snapshot](czech-mica-register.csv) | Earlier export retained for reproducibility | 202 |
+| [Repository snapshot](czech-mica-register.csv) | Listed entries from 3 December 2026 | 202 |
 | [Czech-market selection](https://cryptoczechia.com/data/czech-mica-register.csv) | One row per entity in the published selection | 203 |
 | [Research series](https://cryptoczechia.com/research/data/mica-register.csv) | Includes 203 rows marked `listed` and 2 marked `ended` | 205 |
+
+For a citation to the **3 December register**, use the [fixed CSV snapshot](https://github.com/molotroka123-cell/czech-mica-crypto-register-2026/blob/ec44638315adf9ba07b743cbb60e39887c755559/data/mica-register-czechia-2026-12-03.csv). Filter `status` to `listed` for 202 entries. The other two rows have status `ended`. The DOI above identifies the cost study. Its archive includes the cost CSV, but neither register file.
 
 The website exports can change. For a dated source, use the [archived ESMA file, 10 December 2026](https://cryptoczechia.com/assets/data/CC-RES-2026-02_esma_CASPS_2026-12-10.csv). A difference between file sizes alone does not establish a new authorisation. For example, EUWAX AG appears twice in the archive under one LEI, with different notification dates. Count it once when comparing entities.
 
