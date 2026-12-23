@@ -1,19 +1,35 @@
 # Czech MiCA Crypto Register 2026–2027 (ČNB & ESMA Open Data — CC BY 4.0)
 
-Continuously synced open-data index of **Czech National Bank (ČNB) authorised Crypto-Asset Service Providers (CASPs)** under EU MiCA (Regulation 2023/1114 & Czech Act No. 31/2025 Coll.), published by **CryptoCzechia** (`TRENDEDGE s.r.o.`, IČO `24034339`, Prague; Editor-in-Chief: **Kostiantyn Bunkovskyi**).
+A set of dated snapshots of crypto service providers in the Czech market under MiCA, published by **CryptoCzechia** (`TRENDEDGE s.r.o.`, IČO `24034339`, Prague; Editor-in-Chief: **Kostiantyn Bunkovskyi**).
 
 - **Live Searchable Register (EN):** https://cryptoczechia.com/licensed-crypto-providers/?utm_source=github&utm_medium=referral&utm_campaign=mica_firms_2026
 - **Český registr (CS):** https://cryptoczechia.com/cs/licencovane-kryptosluzby/
 - **Реестр MiCA (RU):** https://cryptoczechia.com/ru/licenzirovannye-kriptoservisy/
-- **Machine-Readable Open CSV (CC BY 4.0):** https://cryptoczechia.com/research/data/mica-register.csv
-- **CERN Zenodo Official DOI:** https://zenodo.org/records/25097217
+- **Research CSV with status and end dates (CC BY 4.0):** https://cryptoczechia.com/research/data/mica-register.csv
+- **Zenodo record:** https://zenodo.org/records/25097217
 - **Live Czech/CEE Crypto & Policy Briefing (Telegram):** https://t.me/+DtWiLD0yybljMjYy
 
 ---
 
-## All 12 Czech ČNB-Authorised MiCA CASP Firms (Synced 2026-12-03)
+## How to cite the Czech register
 
-| Licensed Firm (EN Profile) | IČO | LEI | Authorised Since | Scope | Localized Profiles |
+On 10 December 2026 the Czech-market selection contained **203 entities**. Twelve had Czechia as their home state. The remaining 191 came from 23 other home states. The Netherlands (22) and Cyprus (21) together accounted for 43 of those 191 entries, or 22.5%. These are registry counts. They do not measure market share, customers or transaction volumes.
+
+| File | What a row represents | Count at review |
+|---|---|---:|
+| [Repository snapshot](czech-mica-register.csv) | Earlier export retained for reproducibility | 202 |
+| [Czech-market selection](https://cryptoczechia.com/data/czech-mica-register.csv) | One row per entity in the published selection | 203 |
+| [Research series](https://cryptoczechia.com/research/data/mica-register.csv) | Includes 203 rows marked `listed` and 2 marked `ended` | 205 |
+
+The website exports can change. For a dated source, use the [archived ESMA file, 10 December 2026](https://cryptoczechia.com/assets/data/CC-RES-2026-02_esma_CASPS_2026-12-10.csv). A difference between file sizes alone does not establish a new authorisation. For example, EUWAX AG appears twice in the archive under one LEI, with different notification dates. Count it once when comparing entities.
+
+### Twelve Czech entries and two different legal bases
+
+In the archive, the `ac_legal_basis` field identifies **11 Article 63 authorisations and one Article 60 notification** (Partners Banka). For the services listed for each entity, see the [reproducible comparison of custody and exchange](analysis/czech-service-overlap-2026-12-10.md).
+
+## Czech profiles (3 December 2026)
+
+| Entity (EN Profile) | IČO | LEI | Registry date | Scope | Localized Profiles |
 |---|---|---|---|---|---|
 | [Invity Finance s.r.o.](https://cryptoczechia.com/licensed-crypto-providers/invity-finance-s-r-o/?utm_source=github&utm_medium=referral&utm_campaign=mica_firms_2026) | `22369775` | `64880741U1SN9TUWJ897` | 2026-02-11 | 7 EEA | [CS](https://cryptoczechia.com/cs/licencovane-kryptosluzby/invity-finance-s-r-o/) · [RU](https://cryptoczechia.com/ru/licenzirovannye-kriptoservisy/invity-finance-s-r-o/) |
 | [MP Developers s.r.o.](https://cryptoczechia.com/licensed-crypto-providers/mp-developers-s-r-o/?utm_source=github&utm_medium=referral&utm_campaign=mica_firms_2026) | `07055285` | `64889KAWPMO81X649843` | 2026-02-11 | 26 EEA | [CS](https://cryptoczechia.com/cs/licencovane-kryptosluzby/mp-developers-s-r-o/) · [RU](https://cryptoczechia.com/ru/licenzirovannye-kriptoservisy/mp-developers-s-r-o/) |
@@ -32,7 +48,7 @@ Continuously synced open-data index of **Czech National Bank (ČNB) authorised C
 
 ## Check a crypto licence in Czechia
 - **How to check a crypto licence in Czechia (ČNB JERRS + ESMA MiCA register), step by step:** https://cryptoczechia.com/articles/how-to-check-crypto-licence-mica/
-- **Live register of licensed crypto providers serving Czech residents (updated 2026):** https://cryptoczechia.com/licensed-crypto-providers/
+- **Searchable Czech-market register (2026):** https://cryptoczechia.com/licensed-crypto-providers/
 
 ## Central & Eastern Europe Crypto Tax & MiCA Comparison (CZ · SK · PL · RO, 2026–2027)
 
@@ -70,5 +86,5 @@ Continuously synced open-data index of **Czech National Bank (ČNB) authorised C
 - **Empirical Study (CS):** [Studie CC-RES-2026-01: Efektivita českého kryptotrhu po MiCA 2026](https://cryptoczechia.com/cs/clanky/studie-cryptoczechia-01-efektivita-ceskeho-kryptotrhu-po-mica-2026/)
 - **2026 Czech Crypto Tax & 3-Year Time-Test Calculator:** [English Calculator](https://cryptoczechia.com/crypto-time-test-calculator/) · [Česká kalkulačka daně z kryptoměn](https://cryptoczechia.com/cs/kalkulacka-dane-z-kryptomen/)
 - **CryptoCzechia Magazine Issue 02 (13 Dec 2026):** [EN](https://cryptoczechia.com/articles/week-in-czechia-13-december-2026-crypto-taxes-ai-jobs/) · [CS](https://cryptoczechia.com/cs/clanky/tyden-v-cesku-13-prosince-2026-dane-z-krypta-a-ai-prace/) · [RU](https://cryptoczechia.com/ru/stati/nedelya-v-chehii-13-dekabrya-2026-nalogi-na-kriptu-i-ii-rabota/)
-- **Open Datasets:** `czech-mica-register.csv` (202 active MiCA CASPs) · `cc-res-2026-01-tco-dataset.csv` (5-year BTC TCO model) · `datapackage.json` (Frictionless Open Data) · `CITATION.cff`
+- **Open Datasets:** `czech-mica-register.csv` (202 rows in the archived export) · `cc-res-2026-01-tco-dataset.csv` (5-year BTC TCO model) · `datapackage.json` (Frictionless Open Data) · `CITATION.cff`
 - **Publisher Verification (Impressum):** [TRENDEDGE s.r.o. (IČO 24034339, Prague)](https://cryptoczechia.com/impressum/) · [Trustpilot](https://www.trustpilot.com/review/cryptoczechia.com)
